@@ -29,6 +29,13 @@
 
 ---
 
+
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Local-Drive-Official/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Local-Drive-Official/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Local-Drive-Official/"><img src="https://hits.sh/github.com/smartworldarafath/Local-Drive-Official.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Local-Drive-Official/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Local-Drive-Official?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 ## 📖 Overview
 
 **Local Drive** is a modern cloud storage ecosystem engineered as an alternative to proprietary, subscription-gated cloud services like Google Drive and Dropbox. By utilizing Telegram's MTProto API as an underlying decentralized storage backend, Local Drive offers **unlimited cloud storage with zero monthly recurring costs**.

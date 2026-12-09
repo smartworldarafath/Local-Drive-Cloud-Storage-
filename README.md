@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/Local-Drive-Official/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Local-Drive-Official/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Local-Drive-Official/"><img src="https://hits.sh/github.com/smartworldarafath/Local-Drive-Official.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Local-Drive-Official/graphs/traffic"><img src="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/visits/Local-Drive-Official.svg" alt="Total Visits" /></a>
   <a href="https://github.com/smartworldarafath/Local-Drive-Official/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Local-Drive-Official?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
 </p>
 
